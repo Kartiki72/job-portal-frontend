@@ -1,0 +1,62 @@
+*{
+  box-sizing: border-box;
+}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+   background-color:#eaf0ff;
+
+}
+
+.portfolio-container{
+  min-height:100vh;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+.portfolio-card{
+  width: 100%;
+  max-width: 600px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px #00000020;
+}
+.project-box {
+  background-color: #f0edff;
+  border-radius: 10px;
+  border:1px solid 5b45d6;
+  padding: 5px;
+  margin: 5px 0;
+  color: #5b45d6;
+  font-weight:bold;
+  text-align:center;
+}
+
+h1{
+color:#5b45d6;
+font-size:21px;
+margin-bottom: 10px;
+}
+
+h2{
+ color:#5b35b5;
+ font-size: 21px;
+ margin-top: 25px;
+ margin-bottom:10px;
+}
+ hr{
+  border:none;
+  height:1px;
+  background-color:gray;
+  margin: 25px 0;
+}
+
+p{
+  color:#444;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 8px 0;
+}
